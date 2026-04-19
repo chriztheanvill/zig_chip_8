@@ -1,4 +1,9 @@
-To work
+
+# NOTA:
+
+Si se trata de ejecutar sin argumentos, no funciona.
+
+# To work
 
 ./zig-out/bin/chip_8 ./chip8-roms/NOMBRE_DEL_PROGRAMA
 

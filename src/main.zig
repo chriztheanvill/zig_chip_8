@@ -124,6 +124,12 @@ pub fn main(init: std.process.Init) !void {
     var filename: [:0]const u8 = undefined;
     // Accessing command line arguments:
     const args = try init.minimal.args.toSlice(arena_init);
+
+    if (args.len == 0) {
+        // @panic("Faltan los argumentos!");
+        return;
+    }
+
     for (args) |arg| {
         std.log.info("arg: {s}", .{arg});
         filename = arg;
