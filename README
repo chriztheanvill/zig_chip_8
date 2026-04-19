@@ -1,4 +1,10 @@
 
+Codigo original, funciona con 0.15 (creo) o menos:
+
+	https://github.com/IridescentRose/CHIP-8z/tree/master
+
+Esta re-interpretacion, funciona con 0.16
+
 # NOTA:
 
 Si se trata de ejecutar sin argumentos, no funciona.
