@@ -1,0 +1,5 @@
+To work
+
+./zig-out/bin/chip_8 ./chip8-roms/NOMBRE_DEL_PROGRAMA
+
+./zig-out/bin/chip_8 ./chip8-roms/games/Tetris\ \[Fran\ Dachille,\ 1991\].ch8
